@@ -3,4 +3,4 @@
 SCIPIO ERP for docker is a docker image of the Scipio ERP project. 
 
 ## [Documentation](https://hub.docker.com/r/ilscipio/scipio-erp/)
-To get started with Scipio ERP, follow us on(http://www.scipioerp.com) or on (https://hub.docker.com/r/ilscipio/scipio-erp/).
+To get started with Scipio ERP, follow us on http://www.scipioerp.com or Docker Hub: https://hub.docker.com/r/ilscipio/scipio-erp/.
