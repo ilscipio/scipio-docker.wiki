@@ -1,4 +1,4 @@
-# Welcome to SCIPIO ERP for Docker
+# SCIPIO ERP for Docker
 ## [About the project](http://www.scipioerp.com)
 SCIPIO ERP for docker is a docker image of the Scipio ERP project. 
 
